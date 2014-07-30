@@ -2,17 +2,17 @@
 
 Documentation:
 ----------------------------
-### [Get Started](https://github.com/drawapp8/gamebuilder/wiki/Get-Start)
+### [Get Started](https://github.com/drawapp8/gamebuilder/wiki/)
 
-### [Work With Cocos2d-html5](https://github.com/drawapp8/gameui-for-cocos2d-js/wiki/GetStarted)
+### [Work With Cocos2d-html5](https://github.com/drawapp8/gameui-for-cocos2d-js/wiki/)
 
-### [Work With pixi.js](https://github.com/drawapp8/gameui-for-pixi-js/wiki/GetStarted)
+### [Work With pixi.js](https://github.com/drawapp8/gameui-for-pixi-js/wiki/)
 
-### [Work With panda.js](https://github.com/drawapp8/gameui-for-panda-js/wiki/GetStarted)
+### [Work With panda.js](https://github.com/drawapp8/gameui-for-panda-js/wiki/)
 
-### [Work With phaser.js](https://github.com/drawapp8/gameui-for-phaser-js/wiki/GetStarted)
+### [Work With phaser.js](https://github.com/drawapp8/gameui-for-phaser-js/wiki/)
 
-### [Work With egret.js](https://github.com/drawapp8/gameui-for-egret-js/wiki/GetStarted)
+### [Work With egret.js](https://github.com/drawapp8/gameui-for-egret-js/wiki/)
 
 Related Projects:
 ----------------------------
