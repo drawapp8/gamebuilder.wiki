@@ -19,4 +19,12 @@ Related Projects:
 
 * [gameui-for-cocos2d-js](https://github.com/drawapp8/gameui-for-cocos2d-js) 
 
+* [gameui-for-pixi-js](https://github.com/drawapp8/gameui-for-pixi-js) 
+
+* [gameui-for-panda-js](https://github.com/drawapp8/gameui-for-panda-js) 
+
+* [gameui-for-phaser-js](https://github.com/drawapp8/gameui-for-phaser-js) 
+
+* [gameui-for-egret-js](https://github.com/drawapp8/gameui-for-egret-js) 
+
 * [Canvas ToolKit](https://github.com/drawapp8/cantk)
