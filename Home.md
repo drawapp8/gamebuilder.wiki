@@ -14,10 +14,11 @@ Documentation:
 
 ### [Work With egret.js](https://github.com/drawapp8/gameui-for-egret-js/wiki/)
 
+### [Work With egret.js](https://github.com/drawapp8/gameui-for-egret-js/wiki/)
 Related Projects:
 ----------------------------
 
-* [gameui-for-cocos2d-js](https://github.com/drawapp8/gameui-for-cocos2d-js) 
+* [中文文档](https://github.com/drawapp8/gamebuilder/wiki/%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3) 
 
 * [gameui-for-pixi-js](https://github.com/drawapp8/gameui-for-pixi-js) 
 
