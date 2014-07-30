@@ -1,5 +1,9 @@
 ### [Game Builder](http://gamebuilder.sinaapp.com/appedit.php) is a online game ui editor.
 
+中文文档:
+----------------------------
+### [中文文档](https://github.com/drawapp8/gamebuilder/wiki/%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3) 
+
 Documentation:
 ----------------------------
 ### [Get Started](https://github.com/drawapp8/gamebuilder/wiki/)
@@ -16,7 +20,6 @@ Documentation:
 
 ### [Work With egret.js](https://github.com/drawapp8/gameui-for-egret-js/wiki/)
 
-### [中文文档](https://github.com/drawapp8/gamebuilder/wiki/%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3) 
 
 Related Projects:
 ----------------------------
