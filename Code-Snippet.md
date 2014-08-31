@@ -13,3 +13,17 @@ var body = this.findChildByName("ui-circle-ball").body;
 var speed = new b2Vec2(vx, vy);
 body.SetLinearVelocity(speed);
 ```
+
+ * 2.Play sound effect when body contact.
+
+ > onOpen Of UIScene
+```
+this.loadSoundEffect("contact", "http://bcs.duapp.com/gresources/sounds%2F%E6%8A%80%E8%83%BD%E9%9F%B3%E6%95%88%2F15%E6%AF%92%2F%E6%AF%92%E6%B0%94%E7%81%B5%E5%8A%9B%E7%B1%BB%E6%B3%95%E6%9C%AF3-mcx20070517.wav");
+```
+
+ > onBeginContact Of Body
+
+```
+this.playSoundEffect("contact");
+```
+
