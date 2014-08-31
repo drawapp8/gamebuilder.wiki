@@ -27,3 +27,12 @@ this.loadSoundEffect("contact", "http://bcs.duapp.com/gresources/sounds%2F%E6%8A
 this.playSoundEffect("contact");
 ```
 
+ * 3.Create Shape At Runtime.
+
+ > onClick Of UIScene
+
+```
+var ball = this.findChildByName("ui-circle-ball").clone();
+ball.setPosition(point.x, point.y);
+this.addChild(ball);
+```
