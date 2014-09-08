@@ -44,3 +44,12 @@ this.addChild(ball);
 ```
 this.getWindow().resetGame();
 ```
+
+ * 4.Move the scene
+
+ > onMoved Of UISprite
+
+```
+var scene = this.getWindow();
+scene.setOffset(this.x - 40);
+```
