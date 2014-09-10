@@ -1,0 +1,1 @@
+在菜单“选项”-“外部Javascript库”中引用Javascript文件即可。
