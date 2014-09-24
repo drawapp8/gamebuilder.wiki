@@ -6,6 +6,9 @@
 
 Documentation:
 ----------------------------
+
+### [API Reference](https://github.com/drawapp8/cantk/wiki/English-API)
+
 ### [Get Started](https://github.com/drawapp8/gamebuilder/wiki/Get-Started)
 
 ### [Work With Cocos2d-html5](https://github.com/drawapp8/gameui-for-cocos2d-js/wiki/)
