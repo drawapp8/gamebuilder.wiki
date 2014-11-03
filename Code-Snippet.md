@@ -53,3 +53,30 @@ this.getWindow().resetGame();
 var scene = this.getWindow();
 scene.setOffset(this.x - 40);
 ```
+
+ * 5.Use tween to move sprite
+
+ > onOpen Of UIScene
+
+```
+var sprite = this.findChildByName("ui-sprite");
+var timerID = 0;
+var p0 = { x: 0 };
+var width = this.w;
+var t0 = new TWEEN.Tween(p0)
+    					.to({ x: width }, 2000)
+						.delay(1000)
+						.easing(TWEEN.Easing.Elastic.InOut)
+						.onUpdate(function() {
+                            sprite.setPosition(p0.x, sprite.y);
+                            sprite.postRedraw();
+						})
+						.onComplete(function() {
+							sprite.setPosition(0, 100);
+                            clearInterval(timerID);
+						});
+t0.start();          
+timerID = setInterval(function() {
+    TWEEN.update();     
+}, 16)          
+```
