@@ -1,8 +1,8 @@
 ### Game Builder is a online HTML5 games/apps develop environment.
+----------------------------
+### [App Builder](http://gamebuilder.duapp.com/appbuilder.php)
 
-[App Builder](http://gamebuilder.duapp.com/appbuilder.php)
-
-[Game Builder](http://gamebuilder.duapp.com/gamebuilder.php)
+### [Game Builder](http://gamebuilder.duapp.com/gamebuilder.php)
 
 中文文档:
 ----------------------------
