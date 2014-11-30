@@ -1,4 +1,8 @@
-### [Game Builder](http://gamebuilder.sinaapp.com/appedit.php) is a online game ui editor.
+### Game Builder is a online HTML5 games/apps develop environment.
+
+[App Builder](http://gamebuilder.duapp.com/appbuilder.php)
+
+[Game Builder](http://gamebuilder.duapp.com/gamebuilder.php)
 
 中文文档:
 ----------------------------
