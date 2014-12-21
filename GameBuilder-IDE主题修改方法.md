@@ -1,6 +1,6 @@
 ### 编辑theme.json
 
-theme.json里定义了代码编辑器(ACE: http://ace.c9.io/)的主题，JQueryUI的主题(http://jqueryui.com/)和主界面上各种控件的主题。示例如下：
+theme.json里定义了代码编辑器[ace](http://ace.c9.io/)的主题，[jquery-ui](http://jqueryui.com/)的主题和主界面上各种控件的主题。示例如下：
 
 ```
 {
