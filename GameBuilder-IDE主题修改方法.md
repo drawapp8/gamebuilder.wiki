@@ -1,4 +1,4 @@
-### 编辑theme.json
+* 编辑theme.json
 
 theme.json里定义了代码编辑器[ace](http://ace.c9.io/)的主题，[jquery-ui](http://jqueryui.com/)的主题和主界面上各种控件的主题。示例如下：
 
@@ -283,8 +283,8 @@ theme.json里定义了代码编辑器[ace](http://ace.c9.io/)的主题，[jquery
 }
 ```
 
-### 修改icons里面各种图片，然后用TexturePacker(https://www.codeandweb.com/texturepacker)合并，生成一个大图（合并时格式采用JSON Hash，算法采用basic），文件名与上面的配置文件一致，缺省为images.json和images.png。
+* 修改icons目录里的各个图片，然后用[TexturePacker](https://www.codeandweb.com/texturepacker)合并，生成一个大图（合并时格式采用JSON Hash，算法采用basic），文件名与上面的配置文件保持一致，缺省为images.json和images.png。
 
-### 加载到IDE中测试。再本地建一个HTTPD服务器，把前面生成的theme.json,images.json和images.png放到服务器的目录中。启动服务器，然后访问gamebuilder带上theme-url参数，theme-url为theme.json的URL。示例：
+* 加载到IDE中测试。在本地建一个HTTPD服务器，把前面生成的theme.json,images.json和images.png放到服务器的目录中。启动服务器，然后访问gamebuilder带上theme-url参数，theme-url为theme.json的URL。示例：
 
 http://osgames.duapp.com/gamebuilder.php?theme-url=http://192.168.1.168/ide/images/dark/theme.json
